@@ -17,7 +17,7 @@ import * as random from 'maath/random';
 import { GestureRecognizer, FilesetResolver, DrawingUtils } from "@mediapipe/tasks-vision";
 
 // --- 动态生成照片列表 (top.jpg + 1.jpg 到 .jpg) ---
-const TOTAL_NUMBERED_PHOTOS = 18;
+const TOTAL_NUMBERED_PHOTOS = 8;
 // 修改：将 top.jpg 加入到数组开头
 const bodyPhotoPaths = [
   '/photos/top.jpg',
@@ -450,7 +450,7 @@ const GestureController = ({ onGesture, onMove, onStatus, debugMode }: any) => {
           if (videoRef.current) {
             videoRef.current.srcObject = stream;
             videoRef.current.play();
-            onStatus("圣诞快乐，王佳驹！");
+            onStatus("圣诞快乐，罗欣鱼！");
             predictWebcam();
           }
         } else {
@@ -550,8 +550,8 @@ export default function GrandTreeApp() {
        {/* UI - Custom Message */}
     <div style={{ position: 'absolute', bottom: '30px', left: '40px', zIndex: 10, fontFamily: 'sans-serif', userSelect: 'none' }}>
       <p style={{ fontSize: '24px', color: '#FFD700', fontWeight: 'bold', margin: 0 }}>
-        送给我最善良，正直，勇敢的朋友
-        王佳驹~
+        送给我最可爱，正直，灵动的朋友
+        罗欣雨~
       </p>
     </div>
 
